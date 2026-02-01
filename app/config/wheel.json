@@ -1,0 +1,17 @@
+{
+  "title": "Charity Gala Spin & Win",
+  "subtitle": "Tap SPIN and show the result to our team",
+  "slices": [
+    { "id": "merch10", "label": "10% Off Merch", "emoji": "👕", "weight": 3 },
+    { "id": "next10", "label": "10% Off Next Event", "emoji": "🎫", "weight": 3 },
+    { "id": "raffle", "label": "Raffle Entry", "emoji": "🎟️", "weight": 3 },
+    { "id": "henna", "label": "Henna Pass", "emoji": "🌸", "weight": 2 },
+    { "id": "photo", "label": "Photo Booth Priority", "emoji": "📸", "weight": 2 },
+    { "id": "mc", "label": "MC Shoutout", "emoji": "📺", "weight": 2 },
+    { "id": "spin", "label": "Spin Again", "emoji": "😈", "weight": 1 },
+    { "id": "miss", "label": "Better Luck Next Spin", "emoji": "😅", "weight": 1 }
+  ],
+  "redeemMessage": "Show this screen to redeem ✅",
+  "thanksMessage": "❤️ Thank you for supporting the cause",
+  "ticketUrl": "https://tixverse.com/event/e/charity-gala-r3li5h54fs"
+}
